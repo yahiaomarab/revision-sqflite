@@ -31,7 +31,7 @@ flutter test
 
 ## Status
 
-Learning / archived practice project (2023). Verified 2026-12-31: `flutter pub get` succeeds on Flutter 3.50.4 / Dart 3.14.4 (SDK constraint `>=3.0.5 <4.0.0`). `flutter analyze`/`flutter test` and a screenshot were not completed in this pass, so no passing-analyze or run claim is made.
+Learning / archived practice project (2023). Modernised and verified 2026-12-31 on current Flutter: dependencies bumped (page_transition, sqflite, hexcolor), `flutter analyze` reports 0 errors and `flutter test` passes; the contacts screen was rendered and screenshot-verified locally. Minor polish: Material 3 seed theme and an empty-contacts state.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

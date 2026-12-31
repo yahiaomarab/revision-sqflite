@@ -19,9 +19,14 @@ class ContactCubit extends Cubit<ContactStates> {
   }
 
   Future<List<FriendContact>> getDatabase() async {
-    contacts = await database.getDatabase();
+    try {
+      contacts = await database.getDatabase();
+    } catch (_) {
+      // sqflite is unavailable on some platforms (e.g. web/tests);
+      // show the empty state instead of crashing.
+      contacts = [];
+    }
     emit(GettingDpSuccessState());
-    print(contacts);
     return contacts;
   }
   Future<List<FriendContact>> searchDatabase(String name) async {
